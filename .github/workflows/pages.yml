@@ -1,0 +1,25 @@
+name: Site
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch: # run it after a change in printermuseum/viewer
+permissions: { contents: read, pages: write, id-token: write }
+# One job, and a running one always finishes: a stopped run can leave the site half published.
+concurrency: { group: "site-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event_name != 'pull_request' && 'github-pages' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: brand }
+      - uses: actions/checkout@v4
+        with: { repository: printermuseum/viewer, path: viewer }
+      - name: Check the models and prints
+        run: node viewer/tools/validate.mjs brand
+      - name: Put the site together
+        run: python3 viewer/tools/pages.py brand _site
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/deploy-pages@v4

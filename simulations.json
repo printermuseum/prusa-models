@@ -1,0 +1,22 @@
+{
+"site": {
+ "title": "Prusa",
+ "back": "All Prusas",
+ "about": "The Original Prusa i3 of 2015 in its own CAD, for 3 mm and 1.75 mm filament. Move it by hand or build it step by step.",
+ "address": "https://printermuseum.github.io/prusa-models/",
+ "source": "https://github.com/printermuseum/prusa-models",
+ "museum": "https://printermuseum.xyz/prusa/",
+ "card": "models/prusa-i3-175/card.jpg"
+},
+"simulations": [
+
+],
+"models": [
+{"model": "prusa-i3-175", "title": "Original Prusa i3 (1.75 mm)", "about": "Prusa Research's first own kit, 2015, for 1.75 mm filament, move X, Y and Z by hand", "covers": true},
+{"model": "prusa-i3-3mm", "title": "Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament, move X, Y and Z by hand", "covers": true}
+],
+"guides": [
+{"build": "prusa-i3-175", "title": "Build the Original Prusa i3 (1.75 mm)", "about": "Prusa Research's first own kit, 2015, for 1.75 mm filament in 85 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 85 steps in 3D, each with the parts you need."},
+{"build": "prusa-i3-3mm", "title": "Build the Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament in 88 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 88 steps in 3D, each with the parts you need."}
+]
+}
