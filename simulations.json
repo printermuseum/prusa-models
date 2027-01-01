@@ -16,6 +16,7 @@
 ],
 "guides": [
 {"build": "prusa-i3-175", "title": "Build the Original Prusa i3 (1.75 mm)", "about": "Prusa Research's first own kit, 2015, for 1.75 mm filament in 85 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 85 steps in 3D, each with the parts you need."},
-{"build": "prusa-i3-3mm", "title": "Build the Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament in 88 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 88 steps in 3D, each with the parts you need."}
+{"build": "prusa-i3-3mm", "title": "Build the Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament in 88 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 88 steps in 3D, each with the parts you need."},
+{"build": "prusa-core-one", "title": "Build the Original Prusa CORE One", "about": "Prusa's enclosed CoreXY printer of 2025 in 160 steps, each with its parts", "card": "Put a Original Prusa CORE One together step by step: 160 steps in 3D, each with the parts you need."}
 ]
 }

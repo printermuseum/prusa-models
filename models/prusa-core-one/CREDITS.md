@@ -42,3 +42,19 @@ Prusa Research products. The menu symbols are original drawings based on
 the [CORE One handbook](https://www.prusa3d.com/downloads/manual/prusa3d_manual_coreone_101_en.pdf).
 Prusa Research's kit assembly photos informed the wiring and board layout.
 No trademark rights are granted.
+
+## Interactive guide
+
+Printer Museum wrote the sequence, captions, inventory and views for
+the Original Prusa CORE One. The guide and its static stock follow
+the model terms above, including the separate board license. Ordering,
+kit sizes and assembly cautions refer to Prusa Research’s CORE One kit
+assembly manual 1.00, chapters 1 through 8. This is an independent
+visual aid. Use the current instructions for your kit and electrical
+checks. No photographs or manual pages are redistributed.
+
+The guide uses the published surfaces unchanged. Its additional meshes
+show the existing cable and belt routes at rest. The build scripts and
+checks adapted from the supplied Ender-3 example retain GPL version 3.
+See the script license in the source archive. That license applies to the
+programs separately from the model, board artwork and guide content.
