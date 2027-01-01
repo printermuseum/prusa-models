@@ -6,7 +6,7 @@
  "address": "https://printermuseum.github.io/prusa-models/",
  "source": "https://github.com/printermuseum/prusa-models",
  "museum": "https://printermuseum.xyz/prusa/",
- "card": "models/prusa-i3-175/card.jpg"
+ "card": "card.jpg"
 },
 "simulations": [
 
