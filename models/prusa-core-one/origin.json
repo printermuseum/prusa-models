@@ -1,0 +1,706 @@
+{
+  "kind": "recreation",
+  "name": "Original Prusa CORE One",
+  "maker": "Prusa Research",
+  "title": "2025, revision A5",
+  "source": "https://www.printables.com/model/1520471-prusa-core-one-full-cad-assembly",
+  "check": {
+    "on": "2027-01-01",
+    "model_sha256": "68ce14d0bb0b37aec51ea11279fb5f517d680fc0129597477912e146893c10c1",
+    "source_sha256": "4ead8073806c86df0e2309e905f84664715b2a09b9c384839aa33a8a8591aa08",
+    "unchanged_parts": 447,
+    "bought_parts_replaced": 103,
+    "differences": [
+      {
+        "part": "2 × Ventilator SUNON 60x60x25 v3",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "3 × Pruchodka Fischer IB11 v1",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "3 × 92832A219_Zinc-Plated Steel Button Head Torx Screws",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × 95263A146_Alloy Steel Socket Head Screw",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID1-15246",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID2-15247",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID3-15248",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID4-15249",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID5-15250",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID6-15251",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID7-15252",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID8-15253",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID9-15254",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID10-15255",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID11-15256",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × zdroj_DELTA_POWER_SUPLY v2 / SOLID12-15257",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × Pojistný kroužek Starlock BN38897 3/9,7 v1",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × 91595A387_Dowel Pin",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × 91306A659_NO THREADS_Button Head Hex Drive Screws",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "31 × 91292A112_18-8 Stainless Steel Socket Head Screw",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "4 × samolep 3M",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "3 × Uložení Z motoru E1 v19",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "3 × z-motor_NEMA17-TR-320 v2",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × AFS-IX01-30-301_rectangular_rod",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × linear_rail_SRS_12GN_310 v15",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × vozik_THK_LINEAR_BLOCK_SRS_12GNUU v1",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × x-motor_NEMA17 v1",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "8 × 91292A033_18-8 Stainless Steel Socket Head Screw",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "8 × 92832A215_Zinc-Plated Steel Button Head Torx Screws",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "4 × BN 20165 3265715 pan head screw 30 x 8 WN 5451 _ 10 IP_Stainless steel A2",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × BN 20165 3265715 pan head screw 30 x 8 WN 5451 _ 10 IP_Stainless steel A2",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × ISO 14579 M3x6-A2",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × DIN 562 - M3 x 5.5",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "8 × 92095A471_Button Head Hex Drive Screw",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "2 × 92832A219_Zinc-Plated Steel Button Head Torx Screws (1)",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × Bed cable cover bottom E2 +top E2 v46",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × extruder-motor",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × fes_153302_Rychlo spojka QMS-M5-3",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × LDO50x20blower",
+        "what": "Catalog geometry replaced at its assembly seat",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × Filament_sensor_A5_petr v23",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × Side handle E1 / Component3 (1) (1)",
+        "what": "Omitted duplicate or alternate placement",
+        "evidence": "maker-file",
+        "source": "core_one_assembly.step"
+      },
+      {
+        "part": "1 × Spool",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Filament",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Screen",
+        "what": "Redrawn menu",
+        "evidence": "maker-photo",
+        "source": "CORE One handbook 1.01 p. 18"
+      },
+      {
+        "part": "1 × Menu tiles",
+        "what": "Redrawn menu",
+        "evidence": "maker-photo",
+        "source": "CORE One handbook 1.01 p. 18"
+      },
+      {
+        "part": "1 × Menu icons",
+        "what": "Redrawn menu",
+        "evidence": "maker-photo",
+        "source": "CORE One handbook 1.01 p. 18"
+      },
+      {
+        "part": "1 × Menu selection",
+        "what": "Redrawn menu",
+        "evidence": "maker-photo",
+        "source": "CORE One handbook 1.01 p. 18"
+      },
+      {
+        "part": "1 × Head lettering",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Door PRUSA",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Door CORE",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Door ONE",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Heater block",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × Nozzle",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "2 × Feed gear",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "4 × Impeller",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "12 × Idler",
+        "what": "Added display geometry with estimated dimensions",
+        "evidence": "estimate",
+        "source": "CORE One kit and assembly dimensions"
+      },
+      {
+        "part": "1 × LoveBoard",
+        "what": "Board drawn with estimated outline and layout",
+        "evidence": "datasheet",
+        "source": "FDM-MK4-LoveBoard-38.pdf"
+      },
+      {
+        "part": "1 × xBuddy",
+        "what": "Board drawn with estimated outline and layout",
+        "evidence": "datasheet",
+        "source": "FDM-xBUDDY-44.pdf"
+      },
+      {
+        "part": "1 × xLCD board",
+        "what": "Board drawn with estimated outline and layout",
+        "evidence": "datasheet",
+        "source": "FDM-XL-MKx-xLCD-29.pdf"
+      },
+      {
+        "part": "1 × Extension",
+        "what": "Board drawn with estimated outline and layout",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3 and 7"
+      },
+      {
+        "part": "1 × Stepper splitter",
+        "what": "Board drawn with estimated outline and layout",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3 and 7"
+      },
+      {
+        "part": "173 × Board components and print",
+        "what": "Added packages, contacts, ports and markings",
+        "evidence": "estimate",
+        "source": "Board drawings and xBuddy photograph"
+      },
+      {
+        "part": "1 × NFC antenna",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × IR sensor",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × WiFi module",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × Door switch",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × White light strip",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × Rear harness ties",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "1 × Bed grommet",
+        "what": "Added at estimated location",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–7"
+      },
+      {
+        "part": "81 × Plug, lug and termination parts",
+        "what": "Added housings and contacts",
+        "evidence": "estimate",
+        "source": "CORE One kit wiring photographs"
+      },
+      {
+        "part": "1 × Filament guide",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Tool loom",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Bed sleeve",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × X motor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × Y motor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × Z splitter",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Z Left",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Z Right",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Z Rear",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × Extension link",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Extension power",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "2 × Door sensor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × White LED",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × Chamber left",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "4 × Chamber right",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Chamber NTC",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "3 × Side sensor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "7 × Tool supply",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "24 × Display ribbon",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "2 × Power panic",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Heater in +",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Heater in -",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Power +",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Power -",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Bed -",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Bed +",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Bed NTC",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × RGBW LED",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Functional earth",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × PSU bond",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × CoreXY bond",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × NFC",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Tool breakout",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × NTC",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × E",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Hotend fan",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Thermistor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Heater",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Print fan",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Head sensor",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Load cell",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Bed LED tail",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × PTFE inlet",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "1 × Filament strand",
+        "what": "Added route with estimated bends and length",
+        "evidence": "estimate",
+        "source": "CORE One kit chapters 3–8"
+      },
+      {
+        "part": "2 × CoreXY belts",
+        "what": "Added moving paths",
+        "evidence": "estimate",
+        "source": "CORE One kit chapter 5"
+      }
+    ]
+  }
+}

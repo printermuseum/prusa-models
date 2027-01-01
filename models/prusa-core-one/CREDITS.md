@@ -1,0 +1,44 @@
+# Original Prusa CORE One · 2025, revision A5
+
+No commercial resale.
+
+Prusa Research, [Prusa CORE One full CAD assembly](https://www.printables.com/model/1520471-prusa-core-one-full-cad-assembly).
+The source assembly, including the frame, case, motion system, Nextruder,
+display case, bed and fittings, uses the Open Community License v1.
+This adaptation follows the same terms. The release permits modification,
+repair and internal commercial use, grants a patent license, requires sharing
+alike and excludes commercial resale. Attribution is optional. The model's
+part names identify individual components. The illustrated catalog replacements,
+cable paths, hot end, reel, menu and rendered cards are original additions.
+Prusa and CORE One identify the machine. No endorsement is implied.
+
+## Electronics
+
+Prusa Development a.s., 2023. The adapted board illustrations use these drawings.
+
+- [xBuddy 44](https://www.prusa3d.com/downloads/Electronics_drawings/FDM-xBUDDY-44.pdf)
+- [LoveBoard 38](https://www.prusa3d.com/downloads/Electronics_drawings/FDM-MK4-LoveBoard-38.pdf)
+- [xLCD 29](https://www.prusa3d.com/downloads/Electronics_drawings/FDM-XL-MKx-xLCD-29.pdf)
+
+Board adaptations, including the accompanying extension, are shared under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Copying, modification and commercial use require credit, a license link,
+a description of changes and the same license for adaptations. Shapes,
+component locations and text were reconstructed in 3D. Some values,
+routes and markings are estimates. This is not a wiring or fabrication reference.
+
+The two preview images are renders of this adaptation. No maker photograph,
+manual, firmware, separate logo artwork or schematic image is included.
+The shared viewer and Three.js have separate license notices.
+
+## Source and changes
+
+[Download the adaptation source](source.zip). Use the assembly link above
+for the original STEP. The source includes the placement list, geometry
+and motion scripts, cable table and measured differences. Catalog parts
+were redrawn, alternate placements omitted, and electronics, motion,
+lettering, screen and harness details added. The lettering identifies
+Prusa Research products. The menu symbols are original drawings based on
+the [CORE One handbook](https://www.prusa3d.com/downloads/manual/prusa3d_manual_coreone_101_en.pdf).
+Prusa Research's kit assembly photos informed the wiring and board layout.
+No trademark rights are granted.

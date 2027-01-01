@@ -1,6 +1,6 @@
 # Prusa in 3D
 
-The first Original Prusa i3 kits in their own CAD, in the browser: **https://printermuseum.github.io/prusa-models/**
+The first Original Prusa i3 kits and the CORE One in Prusa's own CAD, in the browser: **https://printermuseum.github.io/prusa-models/**
 
 ![Original Prusa i3 (1.75 mm)](models/prusa-i3-175/card.jpg)
 
@@ -8,6 +8,7 @@ The first Original Prusa i3 kits in their own CAD, in the browser: **https://pri
 |---|---|---|
 | Original Prusa i3 (1.75 mm) | [model](https://printermuseum.github.io/prusa-models/models/prusa-i3-175/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-i3-175/) |
 | Original Prusa i3 (3 mm) | [model](https://printermuseum.github.io/prusa-models/models/prusa-i3-3mm/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-i3-3mm/) |
+| Original Prusa CORE One | [model](https://printermuseum.github.io/prusa-models/models/prusa-core-one/) |  |
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/prusa/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -19,6 +20,7 @@ Each printer keeps the licence of its design. Please credit its makers.
 |---|---|
 | `models/prusa-i3-175` (also the build guide) | Josef Prusa's [Prusa3-vanilla](https://github.com/josefprusa/Prusa3-vanilla), GPL 3.0, and Prusa Research's [Original-Prusa-i3](https://github.com/prusa3d/Original-Prusa-i3), GPL 2.0. Joints, wiring, fitted hardware and the guide are ours. Sources: `models/prusa-i3-175/source.zip`. Credits: `models/prusa-i3-175/CREDITS.md` |
 | `models/prusa-i3-3mm` (also the build guide) | Josef Prusa's [Prusa3-vanilla](https://github.com/josefprusa/Prusa3-vanilla), GPL 3.0, and Prusa Research's [Original-Prusa-i3](https://github.com/prusa3d/Original-Prusa-i3), GPL 2.0. Joints, wiring, fitted hardware and the guide are ours. Sources: `models/prusa-i3-175/source.zip`. Credits: `models/prusa-i3-3mm/CREDITS.md` |
+| `models/prusa-core-one` | Prusa Research's [full CAD assembly](https://www.printables.com/model/1520471-prusa-core-one-full-cad-assembly) of revision A5, Open Community License v1: no commercial resale. Boards: drawn from Prusa's xBuddy, LoveBoard and xLCD drawings, CC BY-SA 4.0. Catalog parts, wiring, hot end and spool are ours. Credits: `models/prusa-core-one/CREDITS.md` |
 
 `origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. Prusa Research has no part in this project.
 
