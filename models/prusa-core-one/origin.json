@@ -6,7 +6,7 @@
   "source": "https://www.printables.com/model/1520471-prusa-core-one-full-cad-assembly",
   "check": {
     "on": "2027-01-01",
-    "model_sha256": "68ce14d0bb0b37aec51ea11279fb5f517d680fc0129597477912e146893c10c1",
+    "model_sha256": "3d789201fba842a61f6a8e297cec1acfbbcba00114acfdb88455dcff599f6598",
     "source_sha256": "4ead8073806c86df0e2309e905f84664715b2a09b9c384839aa33a8a8591aa08",
     "unchanged_parts": 447,
     "bought_parts_replaced": 103,
@@ -384,6 +384,12 @@
         "source": "Board drawings and xBuddy photograph"
       },
       {
+        "part": "2 × Splitter snap pin",
+        "what": "Reconstructed at measured rail holes",
+        "evidence": "maker-photo",
+        "source": "CORE One kit 3.38"
+      },
+      {
         "part": "1 × NFC antenna",
         "what": "Added at estimated location",
         "evidence": "estimate",
@@ -468,19 +474,19 @@
         "source": "CORE One kit chapters 3–8"
       },
       {
-        "part": "1 × Z Left",
+        "part": "4 × Z Left",
         "what": "Added route with estimated bends and length",
         "evidence": "estimate",
         "source": "CORE One kit chapters 3–8"
       },
       {
-        "part": "1 × Z Right",
+        "part": "4 × Z Right",
         "what": "Added route with estimated bends and length",
         "evidence": "estimate",
         "source": "CORE One kit chapters 3–8"
       },
       {
-        "part": "1 × Z Rear",
+        "part": "4 × Z Rear",
         "what": "Added route with estimated bends and length",
         "evidence": "estimate",
         "source": "CORE One kit chapters 3–8"

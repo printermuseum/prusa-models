@@ -58,3 +58,7 @@ show the existing cable and belt routes at rest. The build scripts and
 checks adapted from the supplied Ender-3 example retain GPL version 3.
 See the script license in the source archive. That license applies to the
 programs separately from the model, board artwork and guide content.
+
+## Splitter and reel
+
+We redrew the splitter with its mount pins and plugs, the reel, the tie of the head's cable loom and the lettering on the door. The splitter follows Prusa Research's [back assembly, steps 37 and 38](https://help.prusa3d.com/guide/3-back-assembly_835506#840923) and has the board terms above. Shapes without a maker's file are estimates.
