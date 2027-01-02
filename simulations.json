@@ -2,7 +2,7 @@
 "site": {
  "title": "Prusa",
  "back": "All Prusas",
- "about": "The Original Prusa i3 of 2015 and the CORE One of 2025 in Prusa's own CAD. Move them by hand, or build them step by step.",
+ "about": "The Original Prusa i3 from 2015 to the MK3S+, and the CORE One of 2025, in Prusa's own CAD. Move them by hand, or build them step by step.",
  "address": "https://printermuseum.github.io/prusa-models/",
  "source": "https://github.com/printermuseum/prusa-models",
  "museum": "https://printermuseum.xyz/prusa/",
@@ -12,11 +12,13 @@
 "models": [
 {"model": "prusa-i3-175", "title": "Original Prusa i3 (1.75 mm)", "about": "Prusa Research's first own kit, 2015, for 1.75 mm filament, move X, Y and Z by hand", "covers": true},
 {"model": "prusa-i3-3mm", "title": "Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament, move X, Y and Z by hand", "covers": true},
-{"model": "prusa-core-one", "title": "Original Prusa CORE One", "about": "Prusa's enclosed CoreXY printer of 2025, move X, Y and Z by hand and open its door", "covers": true}
+{"model": "prusa-core-one", "title": "Original Prusa CORE One", "about": "Prusa's enclosed CoreXY printer of 2025, move X, Y and Z by hand and open its door", "covers": true},
+{"model": "prusa-mk3s-plus", "title": "Original Prusa i3 MK3S+", "about": "Prusa's best-known printer, the version of 2020, move X, Y and Z by hand", "covers": true}
 ],
 "guides": [
 {"build": "prusa-i3-175", "title": "Build the Original Prusa i3 (1.75 mm)", "about": "Prusa Research's first own kit, 2015, for 1.75 mm filament in 85 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 85 steps in 3D, each with the parts you need."},
 {"build": "prusa-i3-3mm", "title": "Build the Original Prusa i3 (3 mm)", "about": "Prusa Research's first own kit, 2015, for 3 mm filament in 88 steps, each with its parts", "card": "Put an Original Prusa i3 of 2015 together step by step: 88 steps in 3D, each with the parts you need."},
-{"build": "prusa-core-one", "title": "Build the Original Prusa CORE One", "about": "Prusa's enclosed CoreXY printer of 2025 in 160 steps, each with its parts", "card": "Put an Original Prusa CORE One together step by step: 160 steps in 3D, each with the parts you need."}
+{"build": "prusa-core-one", "title": "Build the Original Prusa CORE One", "about": "Prusa's enclosed CoreXY printer of 2025 in 160 steps, each with its parts", "card": "Put an Original Prusa CORE One together step by step: 160 steps in 3D, each with the parts you need."},
+{"build": "prusa-mk3s-plus", "title": "Build the Original Prusa i3 MK3S+", "about": "The MK3S+ kit in the order of Prusa's own assembly guide in 150 steps, each with its parts", "card": "Put an Original Prusa i3 MK3S+ together step by step: 150 steps in 3D, each with the parts you need."}
 ]
 }
