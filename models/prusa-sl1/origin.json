@@ -6,7 +6,7 @@
  "source": "https://github.com/prusa3d/Original-Prusa-SL1",
  "check": {
   "on": "2027-01-02",
-  "model_sha256": "dae50716b12e643226b27b4f87b20ed3f48196494ad497f1b51a09260e6d8151",
+  "model_sha256": "ca4228480a2a31ff5b6ab968df201dd88f6e7479a470ecb667c8296e7c28847f",
   "source_sha256": "99ad6a37b1237f90020a6767dbd8d0c79a52b46e7e0b64b2e107c8a753150d87",
   "unchanged_parts": 62,
   "bought_parts_replaced": 0,
