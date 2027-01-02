@@ -1,0 +1,742 @@
+{
+ "kind": "recreation",
+ "name": "Original Prusa SL1S SPEED",
+ "maker": "Prusa Research",
+ "title": "2021",
+ "source": "https://github.com/prusa3d/Original-Prusa-SL1",
+ "check": {
+  "on": "2027-01-02",
+  "model_sha256": "c0aa3334fe9b5171fa236a8098353c6aeb14fa268cf3e02353f762723f2fdbad",
+  "source_sha256": "99ad6a37b1237f90020a6767dbd8d0c79a52b46e7e0b64b2e107c8a753150d87",
+  "unchanged_parts": 50,
+  "bought_parts_replaced": 0,
+  "differences": [
+   {
+    "part": "1 × Tower motor with ball screw",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Tilt motor",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Ball nut with flange",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Linear rail",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Rail carriage",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Bearing 20x27x4",
+    "what": "Drawn for this model",
+    "evidence": "maker-file",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Bearing 3x13x5",
+    "what": "Drawn for this model",
+    "evidence": "maker-file",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Circlip 20 mm",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Light gate flag",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Inspection sticker",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Light gate board",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Light fan, 80 mm",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Touch screen 4.3 inch class with start menu",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Speaker",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Wi-Fi aerial",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Blower 75 mm",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Filter fan 60 x 60 x 15",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Filter cartridge",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Sprung lid hinge",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cover switch",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Resin air thermometer",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × PrusaA64-SL1 board",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "9 × Cable tie",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Print display frame, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Print display 5.96 inch, monochrome, 2560 x 1620",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Prusa LCD adapter board",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Spacer of the display adapter",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Washer 6BA",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × A64 connector reducer",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Print platform, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Resin tank, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × FEP film, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Resin tank frame, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Heat sink of the LED array, with bracket",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × LED array with 15 lenses",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Heat sink lock",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Boost board holder",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Prusa LED boost board",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Thermal pad",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Input cover",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Rocker switch",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Blower nozzle, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Sheet over the lid",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Lettering on the cover, SL1S",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap of the lid hinge",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x14, USB board",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "2 × Cap M3x5, air duct",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Square nut M3, air duct",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M4x10, ball nut flange",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "2 × Button M3x20, blower",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Cap M3x5, boost board",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x5, boost holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "8 × Countersunk M3x5, bottom cover",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "8 × Countersunk M3x5, bottom fan cover",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "8 × Cap M3x8, bottom plate",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Cap M3x10, cantilever",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "1 × Cap M4x25, cantilever clamp",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M4x8, clamp pin",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M3x22, connecting rod",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M3x8, display adapter",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Countersunk M4x14, display frame",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Set screw M3x5, eccentric",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "3 × Cap M3x5, electronics holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Countersunk M3x5, filter cover",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Countersunk M3x10, filter housing",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x5, filter housing lid",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M3x18, heat sink",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M4x5, heat sink keyhole",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M4x8, heat sink lock",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Countersunk M4x8, lid hinge",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x5, light gate holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "6 × Cap M4x8, linear rail",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "4 × Cap M3x5, motion controller",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Cap M4x10, platform holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "3 × Cap M3x5, processor board",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Countersunk M3x5, rear cover",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Lock nut M3, rear cover hinge",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Washer M3, rear cover hinge",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Button M4x6, resin sensor lug",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Serrated washer M4, resin sensor lug",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Lock nut M3, rod pivot",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Washer M3, rod pivot",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x5, screw shield",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "2 × Countersunk M3x10, support right",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cap M3x5, switch holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "22 × Tank screw M2.5x8, tank film frame",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "8 × Button M4x6, tilt hinge",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "4 × Cap M3x10, tilt motor holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M4x8, tilt motor holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M3x10, tilt plate",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "8 × Cap M3x8, top plate",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "2 × Cap M4x10, touch screen frame",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Cap M4x8, tower",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Serrated washer M4, tower",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "4 × Cap M3x12, tower motor holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "2 × Cap M4x10, tower motor holder",
+    "what": "Native standard part at the measured seat",
+    "evidence": "estimate",
+    "source": "guesses-sl1s.csv"
+   },
+   {
+    "part": "6 × Cap M3x5, tower sheet",
+    "what": "Native standard part at the measured seat",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 3, tower motor",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 4, tilt motor",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 5, resin sensor",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 6, Wi-Fi aerial",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 7, speaker",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 8, cover switch",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 9, thermometer",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 10, power button",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 12, light fan",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 13, blower",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 14, filter fan",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 15, front USB",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 16, light gate",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 17, print display",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 18, touch screen",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 21, boost power",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 22, boost thermistor",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 23, boost motion M",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 24, boost A64 A",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 25, LED array",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 26, switch lead 1",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "1 × Cable 27, switch lead 2",
+    "what": "Drawn for this model",
+    "evidence": "maker-photo",
+    "source": "SOURCES.md"
+   },
+   {
+    "part": "Tilt hinge left",
+    "what": "bends; extra points along the bend, outline compared",
+    "evidence": "maker-file",
+    "source": "maker-sl1s.csv"
+   },
+   {
+    "part": "Tilt hinge right",
+    "what": "bends; extra points along the bend, outline compared",
+    "evidence": "maker-file",
+    "source": "maker-sl1s.csv"
+   }
+  ]
+ }
+}
