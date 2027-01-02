@@ -15,11 +15,11 @@ The Original Prusa i3 from its first kits to the MK3S+, and the CORE One, in Pru
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/prusa/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
-## Licences
+## Licenses
 
-Each printer keeps the licence of its design. Please credit its makers.
+Each printer keeps the license of its design. Please credit its makers.
 
-| What | Licence |
+| What | License |
 |---|---|
 | `models/prusa-i3-175` (also the build guide) | Josef Prusa's [Prusa3-vanilla](https://github.com/josefprusa/Prusa3-vanilla), GPL 3.0, and Prusa Research's [Original-Prusa-i3](https://github.com/prusa3d/Original-Prusa-i3), GPL 2.0. Joints, wiring, fitted hardware and the guide are ours. Sources: `models/prusa-i3-175/source.zip`. Credits: `models/prusa-i3-175/CREDITS.md` |
 | `models/prusa-i3-3mm` (also the build guide) | Josef Prusa's [Prusa3-vanilla](https://github.com/josefprusa/Prusa3-vanilla), GPL 3.0, and Prusa Research's [Original-Prusa-i3](https://github.com/prusa3d/Original-Prusa-i3), GPL 2.0. Joints, wiring, fitted hardware and the guide are ours. Sources: `models/prusa-i3-175/source.zip`. Credits: `models/prusa-i3-3mm/CREDITS.md` |

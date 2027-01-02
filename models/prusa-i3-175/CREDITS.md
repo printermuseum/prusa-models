@@ -1,13 +1,13 @@
 # Original Prusa i3 (1.75 mm)
 
-Recreation of Prusa Research's kit of 2015, after Josef Prusa's i3 design. Not made or endorsed by Prusa Research. The two sets of parts keep their own licences.
+Recreation of Prusa Research's kit of 2015, after Josef Prusa's i3 design. Not made or endorsed by Prusa Research. The two sets of parts keep their own licenses.
 
-| What | By | Licence |
+| What | By | License |
 | --- | --- | --- |
 | [Prusa3-vanilla](https://github.com/josefprusa/Prusa3-vanilla): frame, corners and most printed parts | Josef Prusa | [GPL 3.0](GPL-3.txt) |
 | [Original-Prusa-i3](https://github.com/prusa3d/Original-Prusa-i3): later printed parts, display supports, fan mount | Prusa Research | [GPL 2.0](GPL-2.txt) |
 | Board drawn anew, simplified, after the [Mini-RAMBo 1.3a](https://github.com/ultimachine/Mini-Rambo) | UltiMachine and contributors | CC BY-SA 3.0 |
-| Joints, movement, wiring, screws, colours, reel, vase, words of the guide | Printer Museum | as the parts they belong to |
+| Joints, movement, wiring, screws, colors, reel, vase, words of the guide | Printer Museum | as the parts they belong to |
 
 The source of every part, with our changes and the scripts, is in [source.zip](source.zip). Each printed part is measured against the maker's file in [maker-measurements.csv](maker-measurements.csv).
 

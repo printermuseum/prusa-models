@@ -12,4 +12,4 @@ Prusa Research designed the printer. This independent reconstruction adds fitted
 
 This model illustrates the assembly. Follow the manufacturer's instructions for wiring and safety.
 
-source.zip has the maker files we used, their licence, and our scripts and tables.
+source.zip has the maker files we used, their license, and our scripts and tables.

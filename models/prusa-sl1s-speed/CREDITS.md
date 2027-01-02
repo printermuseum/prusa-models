@@ -5,9 +5,9 @@ A 3D recreation for looking at, not a wiring or building reference.
 ## Housing and mechanics
 
 Prusa Research a.s., [Original-Prusa-SL1](https://github.com/prusa3d/Original-Prusa-SL1), commit d738856, 2019.
-Licence: [GNU GPL version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
-It allows copying, changing and selling, if the source is offered and the licence stays the same.
-The model and its scripts are passed on under the same licence.
+License: [GNU GPL version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+It allows copying, changing and selling, if the source is offered and the license stays the same.
+The model and its scripts are passed on under the same license.
 All maker parts keep their published shape. `maker.csv` in the source archive lists each one with its file and its measured difference.
 
 ## Circuit boards
@@ -19,8 +19,8 @@ Prusa Research a.s., 2019, all under [CC BY-SA 4.0](https://creativecommons.org/
 - [SL-USB-PCB](https://github.com/prusa3d/SL-USB-PCB), rev. 02
 - [SL-PS-PCB](https://github.com/prusa3d/SL-PS-PCB), rev. 1.4.1
 
-It allows copying, changing and selling with credit, a link, a note of the changes and the same licence.
-Change: turned into coloured meshes, with plugs and cables added. The board adaptations stay under this licence.
+It allows copying, changing and selling with credit, a link, a note of the changes and the same license.
+Change: turned into colored meshes, with plugs and cables added. The board adaptations stay under this license.
 
 ## Drawn for this model
 
