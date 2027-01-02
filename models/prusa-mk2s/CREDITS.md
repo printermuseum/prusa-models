@@ -16,3 +16,5 @@ A study model for looking and learning. Prusa Research designed the printer and 
 Changes to the maker's parts: none in shape. The triangles are welded, posed and colored; `origin.json` holds the measurement of each part against its file.
 
 The marks "PRUSA", "ORIGINAL PRUSA i3 MK2" and "Prusa3D" are part of the published GPL files and are shown as they are there. The display shows a start menu drawn here dot by dot. No photo, manual page or text of a maker is included.
+
+Printer Museum added the wiring, bought parts, and interactive build guide. Step numbers refer to the Prusa Research kit assembly instructions. The guide illustrations and preview images are renders of this model.

@@ -12,7 +12,7 @@ The Original Prusa i3 from its first kits to the MK3S+, and the CORE One, in Pru
 | Original Prusa i3 MK3S+ | [model](https://printermuseum.github.io/prusa-models/models/prusa-mk3s-plus/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-mk3s-plus/) |
 | Original Prusa SL1 | [model](https://printermuseum.github.io/prusa-models/models/prusa-sl1/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-sl1/) |
 | Original Prusa SL1S SPEED | [model](https://printermuseum.github.io/prusa-models/models/prusa-sl1s-speed/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-sl1s-speed/) |
-| Original Prusa i3 MK2S | [model](https://printermuseum.github.io/prusa-models/models/prusa-mk2s/) |  |
+| Original Prusa i3 MK2S | [model](https://printermuseum.github.io/prusa-models/models/prusa-mk2s/) | [guide](https://printermuseum.github.io/prusa-models/guides/prusa-mk2s/) |
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/prusa/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
@@ -28,7 +28,7 @@ Each printer keeps the license of its design. Please credit its makers.
 | `models/prusa-mk3s-plus` (also the build guide) | Prusa Research's [printable parts](https://www.printables.com/model/57217-i3-mk3s-printable-parts) and [frame](https://github.com/prusa3d/Original-Prusa-i3), GPL 2.0. Heatbed: [MK52](https://github.com/prusa3d/Heatbed_MK52_magnetic), CC BY-SA 4.0. Joints, wiring, fitted hardware and the guide are ours. Sources: `models/prusa-mk3s-plus/source.zip`. Credits: `models/prusa-mk3s-plus/CREDITS.md` |
 | `models/prusa-sl1` (also the build guide) | [Original-Prusa-SL1](https://github.com/prusa3d/Original-Prusa-SL1) by Prusa Research, GPL-2.0. Boards by Prusa Research, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Processor board, bought parts, cables and screws are ours. Credits: `models/prusa-sl1/CREDITS.md` |
 | `models/prusa-sl1s-speed` (also the build guide) | Shared parts from [Original-Prusa-SL1](https://github.com/prusa3d/Original-Prusa-SL1) by Prusa Research, GPL-2.0. Boards by Prusa Research, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Everything only the SL1S SPEED has is drawn by us after photographs. Credits: `models/prusa-sl1s-speed/CREDITS.md` |
-| `models/prusa-mk2s` | Prusa Research's [printed parts, frame, and bed](https://github.com/prusa3d/Original-Prusa-i3/tree/MK2), GPL 2.0. Board: [Mini-RAMBo](https://github.com/ultimachine/Mini-Rambo) by UltiMachine, CC BY-SA. Joints, wiring, and fitted hardware are ours. Sources: `models/prusa-mk2s/source.zip`. Credits: `models/prusa-mk2s/CREDITS.md` |
+| `models/prusa-mk2s` (also the build guide) | Prusa Research's [printed parts, frame, and bed](https://github.com/prusa3d/Original-Prusa-i3/tree/MK2), GPL 2.0. Board: [Mini-RAMBo](https://github.com/ultimachine/Mini-Rambo) by UltiMachine, CC BY-SA. Joints, wiring, and fitted hardware are ours. Sources: `models/prusa-mk2s/source.zip`. Credits: `models/prusa-mk2s/CREDITS.md` |
 
 `origin.json` in each model's folder says what was compared with the maker's files, and what differs and why. Prusa Research has no part in this project.
 
